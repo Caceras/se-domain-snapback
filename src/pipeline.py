@@ -4,7 +4,7 @@
 1. Read the registry's list of coming releases and check every release day that has no
    report yet, soonest first. The registry publishes names about a month ahead.
 2. Ask the registry which already released domains are free right now.
-3. Use the time that is left to look up page counts for free domains that lack them.
+3. Use the time that is left to look up page counts for domains that lack them.
 
 Everything stops cleanly at the time limit and continues on the next run.
 """
@@ -18,8 +18,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
-from config import REPORT_DIR, STATE_FILE
-from src import index_checker, registry, state
+from config import LINKS_FILE, REPORT_DIR, STATE_FILE
+from src import index_checker, links, registry, state
 from src.fetcher import fetch_drop_list
 from src.reporter import generate_report
 
@@ -47,7 +47,12 @@ def upcoming() -> dict[str, list[dict]]:
     return dict(sorted(days.items()))
 
 
-def scan_new_days(days: dict, report_dir: Path, deadline: float) -> int:
+def by_strength(ranks: dict, name: str) -> int:
+    """Best linked first, because archive lookups are slow and may not reach everything."""
+    return int(ranks[name]["link_rank"]) if name in ranks else sys.maxsize
+
+
+def scan_new_days(days: dict, report_dir: Path, deadline: float, ranks: dict = {}) -> int:
     done = 0
     for day, domains in days.items():
         if (Path(report_dir) / f"{day}.json").exists():
@@ -56,6 +61,7 @@ def scan_new_days(days: dict, report_dir: Path, deadline: float) -> int:
             break
         for d in domains:
             d["available"] = False  # Not released yet
+        domains.sort(key=lambda d: by_strength(ranks, d["name"]))
         index_checker.check_index_batch(domains, deadline)
         generate_report(domains, output_dir=report_dir, timestamp=day)
         found = sum(1 for d in domains if d["indexed"])
@@ -84,12 +90,12 @@ def check_free(rows: dict, deadline: float, on_save=lambda: None) -> int:
     return registry.check_many([r["domain"] for r in todo], deadline, result)
 
 
-def fill_pages(rows: dict, deadline: float, on_save=lambda: None) -> int:
-    """Page counts for domains someone could register: free ones first, then coming releases."""
+def fill_pages(rows: dict, deadline: float, on_save=lambda: None, ranks: dict = {}) -> int:
+    """Page counts for domains someone could register (free, or coming), best linked first."""
     now = now_text()
     todo = [r for r in rows.values() if not r["pages_checked"] and (r["free"] == "1" or not released(r, now))]
     todo.sort(key=lambda r: r["release_date"], reverse=True)
-    todo.sort(key=lambda r: r["free"] != "1")
+    todo.sort(key=lambda r: by_strength(ranks, r["domain"]))
     count = 0
 
     def result(name, found):
@@ -116,7 +122,8 @@ def summary(rows: dict) -> str:
     )
 
 
-def run(minutes: float, free_minutes: float, report_dir: Path = REPORT_DIR, state_file: Path = STATE_FILE) -> None:
+def run(minutes: float, free_minutes: float, report_dir: Path = REPORT_DIR, state_file: Path = STATE_FILE,
+        links_file: Path = LINKS_FILE) -> None:
     start = time.monotonic()
     end = start + minutes * 60
     days = upcoming()
@@ -125,6 +132,7 @@ def run(minutes: float, free_minutes: float, report_dir: Path = REPORT_DIR, stat
     rows = state.merge(state.from_reports(report_dir), state.load(state_file))
     save = lambda: state.save(state_file, rows)
     save()
+    ranks, _ = links.load(links_file)
 
     print("Free now?", flush=True)
     asked = check_free(rows, min(end, start + free_minutes * 60), save)
@@ -132,12 +140,12 @@ def run(minutes: float, free_minutes: float, report_dir: Path = REPORT_DIR, stat
     print(f"  asked about {asked}. {summary(rows)}", flush=True)
 
     print("New release days", flush=True)
-    scan_new_days(days, report_dir, start + (free_minutes + (minutes - free_minutes) * 0.6) * 60)
+    scan_new_days(days, report_dir, start + (free_minutes + (minutes - free_minutes) * 0.6) * 60, ranks)
     rows = state.merge(state.from_reports(report_dir), rows)
     save()
 
     print("Missing page counts", flush=True)
-    looked = fill_pages(rows, end, save)
+    looked = fill_pages(rows, end, save, ranks)
     save()
     print(f"  looked up {looked}. {summary(rows)}", flush=True)
 

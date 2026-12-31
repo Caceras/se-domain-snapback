@@ -52,13 +52,18 @@ jobs:
           # Only a missing release counts as a first run. Any other error stops here,
           # so saved results are never overwritten with an empty start.
           if gh release view data > /dev/null 2> error.txt; then
-            gh release download data --pattern expired-domains.csv.gz --dir state
+            gh release download data --pattern '*.csv.gz' --dir state
           elif grep -qi "release not found" error.txt; then
             echo "First run"
           else
             cat error.txt; exit 1
           fi
           rm -f error.txt
+
+      - name: Link strength from Common Crawl
+        # Only downloads when a new quarter is out. The scan works without it.
+        continue-on-error: true
+        run: python -u src/links.py
 
       - name: Scan
         run: python -u src/pipeline.py --minutes "${{ inputs.minutes || '300' }}" --free-minutes "${{ inputs.free_minutes || '90' }}"
@@ -67,8 +72,8 @@ jobs:
         if: ${{ !cancelled() && steps.state.outcome == 'success' && hashFiles('state/expired-domains.csv.gz') != '' }}
         run: |
           gh release view data > /dev/null 2>&1 || gh release create data --title "Data" \
-            --notes "Every .se and .nu domain DropScan has listed: release date, archived pages, and whether the registry says it is free. Replaced after each run."
-          gh release upload data state/expired-domains.csv.gz --clobber
+            --notes "expired-domains: every .se and .nu domain DropScan has listed, with release date, archived pages and whether the registry says it is free. links: how well linked every .se and .nu domain was (Common Crawl). Replaced after each run."
+          gh release upload data state/*.csv.gz --clobber
 
       - name: Build static site
         if: ${{ !cancelled() && steps.state.outcome == 'success' }}

@@ -87,7 +87,8 @@ python src/main.py --test-fetch
 
 1. **Coming releases**: reads the registry's (Internetstiftelsen) list and checks every release day that has no report yet. Since 8 December 2026 expired domains wait 30 days instead of 7, so names are known about a month ahead. Nothing was released from 15 December 2026 to 6 January 2027 because of that change.
 2. **Free now?**: asks the registry's own Free service about domains that have been released. Missing DNS is not used, because most names without DNS are registered.
-3. **Page counts**: looks up archived pages (Internet Archive, up to 500) for free domains whose first lookup failed. A failed lookup is stored as "not checked", never as zero.
+3. **Page counts**: looks up archived pages (Internet Archive, up to 500) for free and coming domains that lack them, best linked first. A failed lookup is stored as "not checked", never as zero.
+4. **Links**: once a quarter, reads how well linked every .se and .nu domain was from [Common Crawl's web graph](https://commoncrawl.org/web-graphs) (`links.csv.gz`). A low rank is a strong domain.
 
 Results are kept in `expired-domains.csv.gz` on the [data release](https://github.com/Caceras/se-domain-snapback/releases/tag/data), one row per domain. Daily reports stay in `/reports`.
 

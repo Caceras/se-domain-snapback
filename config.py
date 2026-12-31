@@ -16,7 +16,7 @@ FREE_REQUESTS_PER_SECOND = 20
 ARCHIVE_URL = "https://web.archive.org/cdx/search/cdx"
 ARCHIVE_THREADS = 3       # Lookups at the same time
 ARCHIVE_TIMEOUT_SECONDS = 60
-ARCHIVE_ATTEMPTS = 3      # Tries before a domain is left as "not checked"
+ARCHIVE_ATTEMPTS = 2      # Tries before a domain is left as "not checked"
 ARCHIVE_PAUSE_SECONDS = 1.0  # Pause after each lookup, per thread
 
 DNS_TIMEOUT_SECONDS = 3   # Timeout for DNS lookups
@@ -27,6 +27,7 @@ MIN_INDEXED_PAGES = 1     # Minimum pages to include in report
 # Output
 REPORT_DIR = Path(__file__).parent / "reports"
 STATE_FILE = Path(__file__).parent / "state" / "expired-domains.csv.gz"
+LINKS_FILE = Path(__file__).parent / "state" / "links.csv.gz"
 
 # User agent for web requests
 USER_AGENT = "DropScan/2.0 (+https://github.com/Caceras/se-domain-snapback)"

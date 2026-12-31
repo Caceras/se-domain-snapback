@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 
 import requests
 
-from src import index_checker, pipeline, registry, state
+from src import index_checker, links, pipeline, registry, state
 
 
 def report(folder, day, domains):
@@ -103,6 +103,23 @@ class TestState(unittest.TestCase):
         self.assertEqual(state.readable("plain.se"), "plain.se")
 
 
+class TestLinks(unittest.TestCase):
+    def test_keeps_best_rank_and_only_plain_domains(self):
+        rows = {}
+        links.add_lines(rows, ["900\t1.0\t5\t0.1\tse.a\t3\n", "7\t1.0\t5\t0.1\tcom.b\t1\n", "8\t1\t5\t0\tse.a.www\t1\n"], "g1")
+        links.add_lines(rows, ["400\t1.0\t5\t0.1\tse.a\t4\n", "50\t1.0\t5\t0.1\tnu.c\t1\n"], "g2")
+        links.add_lines(rows, ["999\t1.0\t5\t0.1\tse.a\t4\n"], "g3")
+        self.assertEqual({k: (int(v["link_rank"]), v["graph"]) for k, v in rows.items()}, {"a.se": (400, "g2"), "c.nu": (50, "g2")})
+        with tempfile.TemporaryDirectory() as d:
+            links.save(Path(d) / "l.csv.gz", rows, ["g3", "g2", "g1"])
+            again, done = links.load(Path(d) / "l.csv.gz")
+        self.assertEqual((again["a.se"]["link_rank"], done), ("400", ["g3", "g2", "g1"]))
+
+    def test_best_linked_goes_first(self):
+        ranks = {"b.se": {"link_rank": "5"}, "a.se": {"link_rank": "90"}}
+        self.assertEqual(sorted(["none.se", "a.se", "b.se"], key=lambda n: pipeline.by_strength(ranks, n)), ["b.se", "a.se", "none.se"])
+
+
 class TestRun(unittest.TestCase):
     def test_empty_registry_list_fails_loudly(self):
         with patch("src.pipeline.fetch_drop_list", return_value=[]), self.assertRaises(SystemExit):
@@ -128,7 +145,7 @@ class TestRun(unittest.TestCase):
             report(d, "2026-06-01", {"old.se": blank, "taken.se": blank})
             report(d, "2999-01-01", {"seen.se": blank})
             file = Path(d) / "state" / "s.csv.gz"
-            pipeline.run(1, 0.5, Path(d), file)
+            pipeline.run(1, 0.5, Path(d), file, Path(d) / "none.gz")
             rows = state.load(file)
             self.assertTrue((Path(d) / "2999-01-02.json").exists())
             self.assertEqual(sorted(asked), ["old.se", "taken.se"])       # only released domains
@@ -136,7 +153,7 @@ class TestRun(unittest.TestCase):
             self.assertEqual(rows["old.se"]["pages"], "3")
             self.assertEqual(rows["taken.se"]["free"], "0")
             asked.clear(), looked.clear()
-            pipeline.run(1, 0.5, Path(d), file)
+            pipeline.run(1, 0.5, Path(d), file, Path(d) / "none.gz")
             self.assertEqual((asked, looked), (["old.se"], []))           # nothing is repeated
 
 
