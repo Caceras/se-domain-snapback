@@ -65,6 +65,9 @@ The web interface will be available at `http://localhost:5000`
 ### Basic Usage
 
 ```bash
+# The daily run
+python src/pipeline.py --minutes 300 --free-minutes 90
+
 # List ALL domains releasing tonight (default)
 python src/main.py
 
@@ -80,10 +83,13 @@ python src/main.py --test-fetch
 
 ## How It Works
 
-The scanner performs a simple 2-step process:
+`src/pipeline.py` runs every day (`.github/workflows/daily-scan.yml`):
 
-1. **Fetch Drop Lists**: Retrieves ALL domains releasing on target date from Internetstiftelsen (IIS) API
-2. **Generate Reports**: Creates CSV and JSON reports in the `/reports` directory
+1. **Coming releases**: reads the registry's (Internetstiftelsen) list and checks every release day that has no report yet. Since 8 December 2026 expired domains wait 30 days instead of 7, so names are known about a month ahead. Nothing was released from 15 December 2026 to 6 January 2027 because of that change.
+2. **Free now?**: asks the registry's own Free service about domains that have been released. Missing DNS is not used, because most names without DNS are registered.
+3. **Page counts**: looks up archived pages (Internet Archive, up to 500) for free domains whose first lookup failed. A failed lookup is stored as "not checked", never as zero.
+
+Results are kept in `expired-domains.csv.gz` on the [data release](https://github.com/Caceras/se-domain-snapback/releases/tag/data), one row per domain. Daily reports stay in `/reports`.
 
 ## Configuration
 

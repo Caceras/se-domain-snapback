@@ -2,24 +2,33 @@ name: Daily Domain Scan
 
 on:
   schedule:
-    # Run at 07:00 UTC daily to check domains dropping tomorrow at 04:00 UTC
+    # After the 04:00 UTC release
     - cron: '0 7 * * *'
 
-  # Allow manual trigger for testing
   workflow_dispatch:
     inputs:
-      dry_run:
-        description: 'Dry run (no report generation)'
-        required: false
-        default: 'false'
-        type: boolean
+      minutes:
+        description: 'Time limit for the whole run'
+        default: '300'
+      free_minutes:
+        description: 'Time limit for the "is it free?" check'
+        default: '90'
+
+# Two runs at once would overwrite each other's results
+concurrency:
+  group: daily-scan
+  cancel-in-progress: false
 
 jobs:
   scan:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
 
     permissions:
-      contents: write  # Needed to commit reports
+      contents: write  # Commit reports and update the "data" release
+
+    env:
+      GH_TOKEN: ${{ github.token }}
 
     steps:
       - name: Checkout repository
@@ -34,36 +43,47 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run domain scan
-        run: |
-          if [ "${{ inputs.dry_run }}" = "true" ]; then
-            python src/main.py --dry-run
-          else
-            python src/main.py
-          fi
+      - name: Run tests
+        run: python -m unittest discover -s tests
 
-      - name: Build static site for GitHub Pages
-        if: inputs.dry_run != 'true'
+      - name: Get saved results
+        id: state
+        run: |
+          # Only a missing release counts as a first run. Any other error stops here,
+          # so saved results are never overwritten with an empty start.
+          if gh release view data > /dev/null 2> error.txt; then
+            gh release download data --pattern expired-domains.csv.gz --dir state
+          elif grep -qi "release not found" error.txt; then
+            echo "First run"
+          else
+            cat error.txt; exit 1
+          fi
+          rm -f error.txt
+
+      - name: Scan
+        run: python -u src/pipeline.py --minutes "${{ inputs.minutes || '300' }}" --free-minutes "${{ inputs.free_minutes || '90' }}"
+
+      - name: Save results
+        if: ${{ !cancelled() && steps.state.outcome == 'success' && hashFiles('state/expired-domains.csv.gz') != '' }}
+        run: |
+          gh release view data > /dev/null 2>&1 || gh release create data --title "Data" \
+            --notes "Every .se and .nu domain DropScan has listed: release date, archived pages, and whether the registry says it is free. Replaced after each run."
+          gh release upload data state/expired-domains.csv.gz --clobber
+
+      - name: Build static site
+        if: ${{ !cancelled() && steps.state.outcome == 'success' }}
         run: python build_static_site.py
 
       - name: Commit and push reports
-        if: inputs.dry_run != 'true'
+        if: ${{ !cancelled() && steps.state.outcome == 'success' }}
         run: |
           git config user.name "GitHub Actions"
           git config user.email "actions@github.com"
           git add reports/ docs/
-          # Only commit if there are staged changes
           if git diff --staged --quiet; then
             echo "No new reports to commit"
           else
-            git commit -m "Daily domain report $(date -u +%Y-%m-%d)"
+            git commit -q -m "Daily domain report $(date -u +%Y-%m-%d)"
+            git pull -q --rebase
             git push
           fi
-
-      - name: Upload report artifacts
-        if: inputs.dry_run != 'true'
-        uses: actions/upload-artifact@v4
-        with:
-          name: domain-reports-${{ github.run_id }}
-          path: reports/
-          retention-days: 30
