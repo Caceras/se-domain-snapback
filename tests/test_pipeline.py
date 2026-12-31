@@ -98,6 +98,11 @@ class TestState(unittest.TestCase):
             self.assertEqual((fresh["release_date"], fresh["free"]), ("2027-02-01", ""))
 
 
+    def test_swedish_letters_are_readable(self):
+        self.assertEqual(state.readable("xn--sder-5qa.se"), "söder.se")
+        self.assertEqual(state.readable("plain.se"), "plain.se")
+
+
 class TestRun(unittest.TestCase):
     def test_empty_registry_list_fails_loudly(self):
         with patch("src.pipeline.fetch_drop_list", return_value=[]), self.assertRaises(SystemExit):

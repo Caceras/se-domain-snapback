@@ -10,14 +10,22 @@ import gzip
 import json
 from pathlib import Path
 
-FIELDS = ["domain", "release_date", "pages", "pages_source", "pages_checked", "free", "free_checked"]
+FIELDS = ["domain", "name", "release_date", "pages", "pages_source", "pages_checked", "free", "free_checked"]
 
 # Until this moment the archive query was wrong and always answered 0 pages.
 ZERO_BUG_FIXED = "2026-05-26"
 
 
+def readable(domain: str) -> str:
+    """xn--sder-5qa.se -> söder.se"""
+    try:
+        return domain.encode("ascii").decode("idna")
+    except UnicodeError:
+        return domain
+
+
 def _row(domain: str) -> dict:
-    return dict.fromkeys(FIELDS, "") | {"domain": domain}
+    return dict.fromkeys(FIELDS, "") | {"domain": domain, "name": readable(domain)}
 
 
 def from_reports(report_dir: Path) -> dict[str, dict]:
@@ -40,7 +48,7 @@ def load(path: Path) -> dict[str, dict]:
     if not Path(path).exists():
         return {}
     with gzip.open(path, "rt", newline="", encoding="utf-8") as f:
-        return {r["domain"]: _row(r["domain"]) | r for r in csv.DictReader(f)}
+        return {r["domain"]: _row(r["domain"]) | {k: r[k] for k in FIELDS if r.get(k)} for r in csv.DictReader(f)}
 
 
 def merge(reports: dict[str, dict], saved: dict[str, dict]) -> dict[str, dict]:
