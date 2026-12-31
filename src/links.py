@@ -48,7 +48,7 @@ def save(path: Path, rows: dict[str, dict], done: list[str]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with gzip.open(path, "wt", newline="", encoding="utf-8") as f:
         f.write("# " + " ".join(done) + "\n")
-        writer = csv.DictWriter(f, fieldnames=FIELDS)
+        writer = csv.DictWriter(f, fieldnames=FIELDS, lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows[k] for k in sorted(rows))
 
