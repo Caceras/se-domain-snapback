@@ -20,3 +20,6 @@ env/
 
 # Local testing
 *.log
+
+# Kept on the "data" release instead
+state/

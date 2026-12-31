@@ -1,33 +1,49 @@
 """Check if domains have archived pages in the Wayback Machine (Internet Archive).
 
-Uses the CDX API — free, no auth, no CAPTCHAs, no rate limits that block bots.
-Returns actual archived page counts as a reliable proxy for historical SEO value.
+Uses the CDX API: free, no login. Returns the number of archived pages (up to 500),
+which shows that a real site existed. It does not show that Google indexed it.
+
+A failed lookup is never reported as "no pages": it stays None and is tried again
+by the pipeline on a later run.
 """
 
-import requests
-import time
-
+import random
 import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
+
+import requests
+
 sys.path.insert(0, str(__file__).rsplit("/", 2)[0])
-from config import SCAN_DELAY_SECONDS, USER_AGENT
+from config import (
+    ARCHIVE_ATTEMPTS,
+    ARCHIVE_PAUSE_SECONDS,
+    ARCHIVE_THREADS,
+    ARCHIVE_TIMEOUT_SECONDS,
+    ARCHIVE_URL,
+    USER_AGENT,
+)
+
+MAX_WAIT_SECONDS = 120
 
 
-def check_wayback_index(domain: str) -> dict:
+def _wait_seconds(response, attempt: int) -> float:
+    """How long to wait before the next try: the server's own answer when it gives one."""
+    try:
+        asked = float(response.headers.get("Retry-After"))
+    except (AttributeError, TypeError, ValueError):
+        asked = 0
+    return min(MAX_WAIT_SECONDS, max(asked, 5 * 3 ** attempt)) + random.random()
+
+
+def check_wayback_index(domain: str, attempts: int = 1) -> dict:
     """
-    Check if a domain has archived pages in the Wayback Machine.
-
-    Queries the CDX API for unique archived URLs under the domain.
-    A non-zero count means the domain had real content and was crawled —
-    a strong signal of historical SEO value.
-
-    Args:
-        domain: Full domain name (e.g., "example.se")
+    Count archived pages for a domain and its subdomains.
 
     Returns:
-        Dict with 'indexed' (bool or None), 'estimated_pages' (int or None),
-        'source' ("wayback")
+        Dict with 'indexed' (bool, or None when the lookup failed),
+        'estimated_pages' (int or None) and 'source' ("wayback")
     """
-    url = "http://web.archive.org/cdx/search/cdx"
     # matchType=domain already includes the domain and all its subdomains.
     # Sending "*.example.se" together with matchType=domain makes the CDX server
     # look for a literal hostname starting with "*." and always returns empty.
@@ -39,64 +55,67 @@ def check_wayback_index(domain: str) -> dict:
         "collapse": "urlkey",
         "limit": "500",
     }
-
-    try:
-        response = requests.get(
-            url,
-            params=params,
-            timeout=20,
-            headers={"User-Agent": USER_AGENT},
-        )
-        response.raise_for_status()
-        data = response.json()
-
-        # First row is the header ["urlkey"], rest are results
-        page_count = max(0, len(data) - 1)
-
-        if page_count == 0:
-            return {"indexed": False, "estimated_pages": 0, "source": "wayback"}
-
-        return {"indexed": True, "estimated_pages": page_count, "source": "wayback"}
-
-    except requests.exceptions.RequestException as e:
-        return {"indexed": None, "estimated_pages": None, "source": "wayback", "error": str(e)}
+    error = "not tried"
+    for attempt in range(attempts):
+        response = None
+        try:
+            response = requests.get(
+                ARCHIVE_URL,
+                params=params,
+                timeout=ARCHIVE_TIMEOUT_SECONDS,
+                headers={"User-Agent": USER_AGENT},
+            )
+            response.raise_for_status()
+            # First row is the header ["urlkey"], the rest are results
+            pages = max(0, len(response.json()) - 1)
+            return {"indexed": pages > 0, "estimated_pages": pages, "source": "wayback"}
+        except (requests.exceptions.RequestException, ValueError) as e:
+            error = str(e)[:200]
+        if attempt + 1 < attempts:
+            time.sleep(_wait_seconds(response, attempt))
+    return {"indexed": None, "estimated_pages": None, "source": "wayback", "error": error}
 
 
-def check_index_batch(domains: list[dict], use_fallback: bool = True) -> list[dict]:
+def check_many(names: list[str], deadline: float = None, on_result=None) -> int:
+    """
+    Look up many domains a few at a time and stop starting new ones at the deadline.
+
+    Args:
+        names: Domain names
+        deadline: time.monotonic() value after which no new lookup starts
+        on_result: Called with (name, result) for each finished lookup
+
+    Returns:
+        Number of lookups that were made
+    """
+    def one(name):
+        if deadline is not None and time.monotonic() >= deadline:
+            return 0
+        result = check_wayback_index(name, attempts=ARCHIVE_ATTEMPTS)
+        if on_result:
+            on_result(name, result)
+        time.sleep(ARCHIVE_PAUSE_SECONDS)
+        return 1
+
+    with ThreadPoolExecutor(ARCHIVE_THREADS) as pool:
+        return sum(pool.map(one, names))
+
+
+def check_index_batch(domains: list[dict], deadline: float = None) -> list[dict]:
     """
     Check Wayback Machine archive status for a batch of domains.
 
-    Args:
-        domains: List of domain dicts with 'name' field
-        use_fallback: Unused (kept for API compatibility)
-
     Returns:
-        List of domains with 'indexed', 'estimated_pages', 'source' added
+        List of domains with 'indexed', 'estimated_pages', 'source' added.
+        Domains that were not reached before the deadline get None.
     """
-    results = []
-
-    for i, domain in enumerate(domains):
-        index_info = check_wayback_index(domain["name"])
-        domain.update(index_info)
-        results.append(domain)
-
-        if i < len(domains) - 1:
-            time.sleep(SCAN_DELAY_SECONDS)
-
-    return results
+    by_name = {d["name"]: d for d in domains}
+    for d in domains:
+        d.update({"indexed": None, "estimated_pages": None, "source": "wayback"})
+    check_many(list(by_name), deadline, lambda name, result: by_name[name].update(result))
+    return domains
 
 
 if __name__ == "__main__":
-    test_domains = [
-        "google.se",
-        "github.com",
-        "xyznonexistent123456789.se",
-    ]
-
-    for domain in test_domains:
-        print(f"Checking {domain}...")
-        result = check_wayback_index(domain)
-        print(f"  Indexed: {result['indexed']}")
-        print(f"  Pages:   {result['estimated_pages']}")
-        print(f"  Source:  {result['source']}")
-        time.sleep(1)
+    for name in ["google.se", "xyznonexistent123456789.se"]:
+        print(name, check_wayback_index(name, attempts=ARCHIVE_ATTEMPTS))
