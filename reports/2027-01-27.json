@@ -1,0 +1,6816 @@
+{
+  "generated_at": "2027-01-01T10:25:10.382257+00:00",
+  "total_domains": 681,
+  "domains": [
+    {
+      "domain": "sportdepan.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 763,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "familjensfynd.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 622,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "arianadamon.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 266,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "emmasjodindesign.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 184,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "mediumpodden.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 168,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "casualcacti.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 156,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "svenskaannonser.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 128,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ienmening.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 114,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--lnapengarenklare-dob.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 94,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "nabf.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 90,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "runfar.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 88,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "rolandsnaturfoto.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 83,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "modecompaniet.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 75,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "tjejernas-athena.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 61,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "curtgidlund.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 49,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "skolvaren.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 40,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "toolsvoorteams.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 38,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "grudin.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 37,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "flando-relining.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 30,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "grannensskafferi.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 30,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "commodia.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 27,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "lisabygden.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 22,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "everytimefitness.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 21,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "hanssonsskradderi.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 21,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "diteclidkoping.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 20,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "olleihuddinge.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 20,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "monchichinyheter.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 19,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ulfpalm.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 19,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "bastadallservice.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 18,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "elektriker24.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 18,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "isodent.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 18,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "cykelkonsulterna.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 15,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "futurecheerchampionships.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 15,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "infinityclean.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 15,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "pipo.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 15,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "taxibooking.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 15,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--tongngarne-45a.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 15,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ahgrens-dental.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 13,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "domcoola.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 13,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "exponorr.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 13,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "papayacoconut.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 13,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "qvirre.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 13,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kallbadare.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 12,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stadmopsen.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 12,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "auroraglow.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 11,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "hedqvistloosme.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 11,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "iris-lund.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 11,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "veridict.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 11,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "lennartcg.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 9,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ruvhten.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 9,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "barbershopbydavid.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 8,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "fotowerkstan.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 8,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "restaurangmulligans.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 8,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "2finafotter.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 7,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "lekia-kristianstad.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 7,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "takbytekarlstad.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 7,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "cegeglas.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 6,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "familjhund.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 6,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "mini-mini.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 6,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ta-driftteknik.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 6,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "comfort4u.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 5,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ekenskog.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 5,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "iovik.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 5,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "jamstalldfestival.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 5,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "qpltransport.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 5,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "rinkebydjurklinik.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 5,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "wasabimajorna.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 5,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "awardplanner.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 4,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "badavvo.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 4,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "casinofreespinsguiden.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 4,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "citybyggkok.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 4,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "houseofpower.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 4,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "jsllinvestment.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 4,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "restaurangugnar.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 4,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "tinastradgard.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 4,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "brukshotelletroma.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 3,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "jazzmatazz.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 3,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "qnrq.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 3,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "activeclub.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 2,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "basis.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 2,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "casinonsvenska.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 2,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "debkastudios.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 2,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "esportgamblers.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 2,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "innuendo.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 2,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kennethbrostrom.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 2,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "koppa.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 2,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "laurentii.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 2,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "leidsch.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 2,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "shbilservice.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 2,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "24apotek.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "agentskills.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "allinredning.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "allmanningar.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "anjo.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ansvara.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "appelo.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "artbyvalman.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "arvikafotboll.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "avionaa.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "baravanligtvatten.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "bavern.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "bennycarlsson.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "bokvarhemma.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "bour.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "brfvard.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "brytupp.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "byggnadsakustik.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "citat-och-ordsprak.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "compression.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "curso.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "davidengman.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "departmentofdoing.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "diabetesmellitus.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "finergy.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "flyttfirmahultsfred.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "flyttfirmaivaxjo.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "foreningskartan.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "fortnoxkonsult.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "gladiumdesign.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "gnosjobiltvatt.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "growify.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "hotellfriendsarena.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "houseofstyling.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "info-sweden.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "interevent.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "jeepstuff.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "karismasthlm.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kattas.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kinazeidler.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kincogloves.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "knaverlof.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "lidkopingpizzeria.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "liothe.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "luktfri.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "makromedia.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "medicalbohus.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "medicalgardsten.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "minegnakokbok.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "nopayn.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "nordichighvacuum.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "northugshop.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "nothug.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "notug.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "o2vindkraft.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "orcinus.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "orgcapital.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "plmvision.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "replika.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "salcon.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "schenkerakeri.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "sk50.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "slm-guide.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stepr.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "suzyaskwhy.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "sveavardbemanning.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "swedenonline.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "systemwi.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "tjejtrampet.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "tkholmstrom.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "tolven.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "truesales.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "uzu.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "vastel.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "whitelabelseo.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--fastvrd-ixa.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "zserv.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": true,
+      "estimated_pages": 1,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "2form.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aaroit.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ab25kap11.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ab25skiljeperson.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "abpu25kap11.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "abpu25skiljeperson.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "absolutbajen.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ad-plast.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "adjusting.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "adplast.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "adrides.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "agentnetworks.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "agileteamcoach.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "agronomics.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aiapparna.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aibilderna.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aioconsulting.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aiodataconsulting.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aiplattformarna.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aiprogrammen.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aiskrivning.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aiskrivverktyg.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aital.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aitext.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aitextat.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aitrenderna.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aiutbildningisverige.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aiverktyget.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "akustikskolan.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "alcro-beckers.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "alexanderwassberg.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "allemansgruppen.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "almsjuridik.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "amazenshop.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "amazonpayphrase.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "amstorsleff.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "anderssundin.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "annicaochdmitry.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "anpri.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ansvaragroup.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ansvarainkasso.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ansvarainvestment.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ansvaraparkering.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ansvarx.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "anydaywell.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "apoteksguiden.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "appotech.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "appstar.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aptlyelektro.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aptlyvvs.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "arebarbellclub.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "artistevent.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "artonday.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "artonde.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aspen11.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aspenelva.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "aurorahome.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "auschwitz.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "bacboard.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "balance-checkpoint.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "begagnadeelbilar.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "bellevuepizzafalafel.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "betalio.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "bfj-holding.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "billigkattsand.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "biodent.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "biopella.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "birabirabira.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "bistrofontanen.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "blackmagicdesign.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "blackmagicdesign.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "blademaster.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "bokaare.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "bokvarhemma.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "bostalletsentr.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "boughtbymany.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "boverakonsult.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "br4nd.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "brasum.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "brikkafk.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "businessai.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "buurtwonen.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "cantorclin.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "carefull.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "centralastudiestodsnamnden.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "chickglam.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "chrippa.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "clamydia.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "clsfd.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "composter.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "contdesk.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "contentcrossmedia.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "contextasaservice.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "contextengine.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "contextkit.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "contextskills.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "crossingcontinents.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "crystalhairremover.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "cxl.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "dagmarswayofart.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "dailywunder.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "danilopavlovic.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "dejtingbloggen.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "dejtingcoach.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "delasign.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "deleijer.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "deschamps.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "desiro.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "dewinkel.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "differentiafamily.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "directskaraborg.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "dittskolval.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "dogbarn.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "dogconsulting.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "dopamincoach.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "dopaminecoach.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "duethou.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ebatteri.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ecobyearth.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ecoflux.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ecowash.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "edumad.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ekeropingisopen.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ekobyggab.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ekonomiabonnemang.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ekonomipeppad.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ekopaus.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "elbilsladdbox.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "elbilspris.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "elbilspriser.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "elektrotilpasninger.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "elitinvest.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "elizmstudio.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "eltilpasninger.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "elverdi-as.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "emmaswebbdesign.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "enamellokitchenfront.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "endobalance.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "enhorningsprinsessa.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ennorasamfallighet.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "epsuits.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "euroiz.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "eyecandyfilm.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "eyepoint.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "facility.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "familjensguide.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "fardiganmalan.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "fastvard.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "fixify.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "flaskexperterna.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "flyttfirmaihalmstad.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "flyttfirmaioskarshamn.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "fodelseladan.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "fonturis.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "foreningskarta.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "fortoj.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "g9n.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "gasell.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "gastrotopcard.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "geced.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "generationai.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "gislavedsnusfabrik.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "glowupclinic.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "godman-stf.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "golfballs.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "golfs.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "grabbkultur.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "greatflyers.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "greengardab.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "grogg.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "gronaelavtal.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "gunshop.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "gymmax.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "haarlemart.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "halsotipsen.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "handlafordon.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "handlaspel.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "handlatvspel.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "hanro.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "hanterastressen.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "hanteringavstress.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "happysteg.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "hardcorelads.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "hejalf.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "hemlisar.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "hemmagrejor.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "hemmavaccin.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "henrikjorgensen.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "heron.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "hkpdiv.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "homedash.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "hubzero.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "humanmatch.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "i-service.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "icheap.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "idrottsservice.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ifmh.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "igross.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "imentor.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "immunscape.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "impactwi.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "impulsaanjecommercielegroei.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "inbodysweden.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "indiskakoketgbg.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "industrikranar.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "infogamaleibyyg.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "inkub.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "inokim.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "intelliform.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "intowash.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "itster.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "itx.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "iuckompetensnorr.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "jakobxvilhelm.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "jaktkangor.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "josefinedaniel.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kanbergsolar.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "karlshamn-ventspils.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "karlshamnventspils.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kasso.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "keebo.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kemskydd.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "klubbkollage.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "konstvag76.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kontextapi.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kontextblog.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kontextbot.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kontextcanvas.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kontextpersona.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kontextvoice.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kontrollplaner.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kowloon.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kozyflame.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "krabbit.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kreativabarn.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kreativmeditation.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "krisu.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "krogarstatistik.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kryddigmode.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ktx.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "kulturochtanke.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "laddstationhemma.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "lagerbolagsverket.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "lasambassaden.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "lechnernyheter00.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ledrampspecialisten.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "liferequiresaction.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "liferequiresaction.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "lillahunden.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "lillakreativa.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "lingonsaft.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "lmjelassi.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "lonabonnemang.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "loneabonnemang.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "lp-entreprenad.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "lpbokforing.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ludwigs.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "lupen.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "luxon.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "luxurypetshop.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "mabraguide.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "mabratipsen.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "mackakuten.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "madebyadolfsson.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "maison-naya.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "maisonnaya.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "maklarinterior.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "maltavlan.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "manella.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "markarbetetyreso.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "marveloussverige.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "mattej.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "mattestorpresort.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "medicalhovas.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "medicalkortedala.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "meditativtskapande.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "membee.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "meroya.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "mildrastress.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "mind-map.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "mindfulnessinaturen.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "minelverdi.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "mingelringar.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "mirocare.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "mixat.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "mobsec.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "modulelist.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "moroidiachriston.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "mtrading.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "musikaliskakvarteret.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "mykpaket.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "mysbrasan.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "narkotikautbildning.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "naturpaus.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "neuromeld.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "noraboestad.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "nordic-pipesupports.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "nordicinnovationhouse.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "nordlarm.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "northbridgecapital.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "northbridgecapital.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "nortug.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "oliviascloset.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "olivved.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "oliwe.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "olssonsknivar.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "omfartsvej.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "onlinesportsbetting.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "orebroterrarie.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "orfeous.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "owusumedia.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "pack2match.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "passporttoparadi.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "passthison.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "pavoa.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "peano.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "pedab.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "performance-recovery.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "personabonnemang.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "personalabonemang.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "personalabonnemang.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "personligautvecklingen.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "planos.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "plintans.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "porrbutiken.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "prebly.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "primedeliandbakery.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "prinsesstartan.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "prismastadservice.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "privatleasingbilar.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "produktivmeditation.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "prolimit.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "proteinshop.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "protintsweden.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "psykoanalytikern.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "qztr.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "racerrenoveraren.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "re-chair.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "re-chair.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "receptetonline.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "rechair.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "renskincare.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "reseekonom.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "retreatsisverige.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "richardandco.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "rimlighetspodden.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "robbansknivsliperi.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "rostock-ventspils.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "rostockventspils.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "routez.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ruimte-voor-creativiteit.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ruttoptimering.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ruttplanering.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "sagerx.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "sandnaset.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "saxlab.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "scento.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "searcheverywhere.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "sglow.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "shapeandfill.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "share-point.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "silkvalley.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "sing-sing.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "sistaradenpartner.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "sitsmart.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "sitsmart.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "sjalvlakande.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "skandal.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "skandiaguld.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "skogsbada.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "skogsdusch.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "skogsduscha.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "skogsterapi.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "smyckesvaruhuset.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "snabbkaffe.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "snabbkak.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "snacklabbet.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "snickareab.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "snobbenhardesign.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "snyggastiorebro.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "somatheeram.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "soundbank.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "specialistlakarelulea.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "speciality-drinks.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "specialitydrinks.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "specialregister.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "spettochspade.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ss-elektriker.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "staketgross.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "standupisolen.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stay4real.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "staycationisverige.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stegert.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stf-malmo.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stillhetivardagen.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stillhetsretreat.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stoppavanstyret.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stoppavanstyret.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "strandviks.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stresshantera.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stresslab.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stresslab.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stresslabbet.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stripklubb-stockholm.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stripklubbstockholm.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stripp-klubbstockholm.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "strippklubb-stockholm.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "strippklubbstockholm.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "strippteasestockholm.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "striptease-stockholm.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "strobergsbygg.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stuc.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stucadoor-amsterdam.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "studentblackbox.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "studiosaralevin.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "stylinggroup.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "sveabilservice.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "svenskaannonser.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "sverigeroleplay.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "sweclocker.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "swedensbig5.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "swedensbigfive.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "swedishhumanprotocol.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "swedishweekend.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "sydpac.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "tassisen.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "taxibilverkstad.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "taxibooking.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "teamix.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "textproduktion.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "the-rose-maze.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "thebirthbox.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "theemmedit.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "thenailcollection.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "thepicturegallery.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "thequantumqueens.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "therosemaze.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "thestresslab.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "thestresslab.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "thuistest.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "tidexp.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "torbjornsassersson.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "tord.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "trackside.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "trallerix.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "tramera.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "transcendent.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "transformeerjebedrijf.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "trosahalsokost.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "umw.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "ungaforetagare.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "unnoi.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "utejympa.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "vastindien.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "velourasverige.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "veltronheaters.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "vetcore.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "vetkintape.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "viamaggio.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "vigeo.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "vigeo.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "viktorochjohanna.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "vildrot.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "vinestudio.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "vinhaket.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "vinhede.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "viogroupe.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "vitabergskonfektyr.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "vitafy.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "wagafood.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "weekendisverige.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "whitelabelagency.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "wild-roses.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "wshfy.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--bipolr-fua.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--bjrkdesign-fcb.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--brfvrd-lua.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--existentiellhlsa-7nb.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--frdiganmlan-l8ah.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--freningskarta-imb.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--freningskartan-vpb.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--frostfriascken-fib.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--frtj-5qac.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--grnaelavtal-sfb.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--gsab-5qa.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--gteneplast-ecb.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--handlaklder-s8a.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--hlsotipsen-q5a.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--hudlge-sua.nu",
+      "tld": "nu",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--jaktkngor-z2a.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--kkskitt-90a.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--konserveramleri-rlb.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--konstvg76-02a.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--kpakonst-n4a.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--lftadalensstuteri-zzb.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--lkarenonline-gcb.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--lskadehem-u2a.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--mbraguide-52a.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--mbratipsen-15a.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--mklarinterir-gcb6x.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--motorvrmarstyrning-qtb.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--nrproducenter-bfb.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--plastpseskatt-ufb.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--plsfrisverige-bfb.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--rdahuset-n4a.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--restads-80a.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--robinsjstrmbygg-ftbd.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--sjlvlkande-r5ad.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--sjtomter-o4a.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--snabbkk-bxa.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--trneryd-90a.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--undermtning-q8a.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xn--vra-bma.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "xxh.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    },
+    {
+      "domain": "zurveya.se",
+      "tld": "se",
+      "release_date": "2027-01-27",
+      "available": false,
+      "indexed": false,
+      "estimated_pages": 0,
+      "index_source": "commoncrawl",
+      "checked_at": "2027-01-01T10:25:10.382257+00:00"
+    }
+  ]
+}
