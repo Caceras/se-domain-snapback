@@ -2,17 +2,14 @@ name: Daily Domain Scan
 
 on:
   schedule:
-    # After the 04:00 UTC release
-    - cron: '0 7 * * *'
+    # Every other hour, just after the 04:00 UTC release. A run ends early when nothing is due.
+    - cron: '17 */2 * * *'
 
   workflow_dispatch:
     inputs:
       minutes:
-        description: 'Time limit for the whole run'
-        default: '300'
-      free_minutes:
-        description: 'Time limit for the "is it free?" check'
-        default: '90'
+        description: 'Time limit for the scan'
+        default: '105'
 
 # Two runs at once would overwrite each other's results
 concurrency:
@@ -22,7 +19,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 355
+    timeout-minutes: 175
 
     permissions:
       contents: write  # Commit reports and update the "data" release
@@ -52,9 +49,10 @@ jobs:
           # Only a missing release counts as a first run. Any other error stops here,
           # so saved results are never overwritten with an empty start.
           if gh release view data > /dev/null 2> error.txt; then
-            gh release download data --pattern '*.csv.gz' --dir state
+            gh release download data --dir state --pattern 'expired-domains.csv.gz' --pattern 'links.csv.gz' --pattern 'history.parquet' --pattern 'status.json'
           elif grep -qi "release not found" error.txt; then
             echo "First run"
+            gh release create data --title "Data" --notes "domains: everything known about every .se and .nu domain DropScan has listed. expired-domains, links and history are the scanner's own memory. status.json says what it is doing now."
           else
             cat error.txt; exit 1
           fi
@@ -65,15 +63,19 @@ jobs:
         continue-on-error: true
         run: python -u src/links.py
 
+      - name: Page history from Common Crawl
+        # Only reads crawls that are not in the file yet, about one a month.
+        continue-on-error: true
+        run: python -u src/crawls.py
+
       - name: Scan
-        run: python -u src/pipeline.py --minutes "${{ inputs.minutes || '300' }}" --free-minutes "${{ inputs.free_minutes || '90' }}"
+        env:
+          PUBLISH: '1'  # Progress and results go to the "data" release while the scan runs
+        run: python -u src/pipeline.py --minutes "${{ inputs.minutes || '105' }}"
 
       - name: Save results
         if: ${{ !cancelled() && steps.state.outcome == 'success' && hashFiles('state/expired-domains.csv.gz') != '' }}
-        run: |
-          gh release view data > /dev/null 2>&1 || gh release create data --title "Data" \
-            --notes "expired-domains: every .se and .nu domain DropScan has listed, with release date, archived pages and whether the registry says it is free. links: how well linked every .se and .nu domain was (Common Crawl). Replaced after each run."
-          gh release upload data state/*.csv.gz --clobber
+        run: gh release upload data state/*.csv.gz state/*.parquet state/status.json --clobber
 
       - name: Build static site
         if: ${{ !cancelled() && steps.state.outcome == 'success' }}
@@ -85,7 +87,7 @@ jobs:
           git config user.name "GitHub Actions"
           git config user.email "actions@github.com"
           git add reports/ docs/
-          if git diff --staged --quiet; then
+          if git diff --staged --quiet -- reports/; then
             echo "No new reports to commit"
           else
             git commit -q -m "Daily domain report $(date -u +%Y-%m-%d)"

@@ -1,5 +1,7 @@
 """Tests for the daily run: free checks, retries, and nothing lost between runs."""
 
+import csv
+import gzip
 import json
 import sys
 import tempfile
@@ -12,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 
 import requests
 
-from src import index_checker, links, pipeline, registry, state
+from src import crawls, index_checker, links, pipeline, publish, registry, state
 
 
 def report(folder, day, domains):
@@ -55,6 +57,12 @@ class TestArchiveLookup(unittest.TestCase):
     def test_deadline_stops_new_lookups(self, check):
         self.assertEqual(index_checker.check_many(["a.se", "b.se"], deadline=time.monotonic() - 1), 0)
         check.assert_not_called()
+
+    @patch("src.index_checker.time.sleep")
+    @patch("src.index_checker.check_wayback_index", return_value={"indexed": None})
+    def test_gives_up_when_the_archive_is_down(self, check, sleep):
+        index_checker.check_many([f"{i}.se" for i in range(200)])
+        self.assertLess(check.call_count, 20)
 
 
 class TestRegistry(unittest.TestCase):
@@ -128,11 +136,11 @@ class TestRun(unittest.TestCase):
     def test_whole_run(self):
         feed = {"se": [{"name": "soon.se", "release_at": "2999-01-02"}, {"name": "seen.se", "release_at": "2999-01-01"}],
                 "nu": [{"name": "soon.nu", "release_at": "2999-01-02"}]}
-        asked, looked = [], []
+        asked, looked, uploads = [], [], []
 
         def free(name, attempts=2):
             asked.append(name)
-            return name == "old.se"
+            return name != "taken.se"
 
         def pages(name, attempts=1):
             looked.append(name)
@@ -142,19 +150,73 @@ class TestRun(unittest.TestCase):
                 patch("src.registry.is_free", side_effect=free), patch("src.index_checker.check_wayback_index", side_effect=pages), \
                 patch("src.index_checker.time.sleep"):
             blank = {"indexed": None, "estimated_pages": None, "index_source": "wayback"}
-            report(d, "2026-06-01", {"old.se": blank, "taken.se": blank})
-            report(d, "2999-01-01", {"seen.se": blank})
-            file = Path(d) / "state" / "s.csv.gz"
-            pipeline.run(1, 0.5, Path(d), file, Path(d) / "none.gz")
-            rows = state.load(file)
-            self.assertTrue((Path(d) / "2999-01-02.json").exists())
-            self.assertEqual(sorted(asked), ["old.se", "taken.se"])       # only released domains
-            self.assertEqual(sorted(looked), ["old.se", "seen.se", "soon.nu", "soon.se"])  # never the taken one
-            self.assertEqual(rows["old.se"]["pages"], "3")
-            self.assertEqual(rows["taken.se"]["free"], "0")
-            asked.clear(), looked.clear()
-            pipeline.run(1, 0.5, Path(d), file, Path(d) / "none.gz")
-            self.assertEqual((asked, looked), (["old.se"], []))           # nothing is repeated
+            report(d, "2026-06-01", {"old.se": blank, "taken.se": blank, "plain.se": blank})
+            out = Path(d) / "state"
+            out.mkdir()
+            history(out / "h.parquet", {"soon.se": 12, "old.se": 40})
+            links.save(out / "l.gz", {"plain.se": {"domain": "plain.se", "link_rank": 5, "hosts": 1, "graph": "g"}}, ["g"])
+
+            def go():
+                asked.clear(), looked.clear(), uploads.clear()
+                pipeline.run(1, 0.5, Path(d), out / "s.csv.gz", out / "l.gz", out / "h.parquet",
+                             publish.Publisher(out, lambda path: uploads.append(path.name)))
+
+            go()
+            coming = {r["domain"]: r for r in json.loads((Path(d) / "2999-01-02.json").read_text())["domains"]}
+            self.assertEqual((coming["soon.se"]["estimated_pages"], coming["soon.nu"]["indexed"]), (12, False))
+            self.assertEqual(sorted(asked), ["old.se", "plain.se", "taken.se"])  # only released domains
+            self.assertEqual(looked, ["plain.se"])                                # linked, but no crawl saw it
+            with gzip.open(out / "domains.csv.gz", "rt", encoding="utf-8") as f:
+                rows = {r["domain"]: r for r in csv.DictReader(f)}
+            self.assertEqual((rows["old.se"]["pages"], rows["old.se"]["free"], rows["old.se"]["language"]), ("40", "1", "swe"))
+            self.assertEqual((rows["taken.se"]["free"], rows["soon.se"]["free"], rows["plain.se"]["archive_pages"]), ("0", "", "3"))
+            status = json.loads((out / "status.json").read_text())
+            self.assertEqual((status["stage"], status["totals"]["free"], status["totals"]["coming"], status["crawls"]), ("idle", 2, 3, 1))
+            self.assertEqual(uploads[-2:], ["domains.csv.gz", "status.json"])     # the list goes up before its version number
+            go()
+            self.assertEqual((asked, looked), ([], []))                           # nothing is repeated too early
+
+    def test_valuable_domains_are_asked_about_more_often(self):
+        row = lambda name, hours, free="1": {"domain": name, "release_date": "2026-06-01", "free": free,
+                                             "free_checked": pipeline.hours_ago(hours) if hours else ""}
+        rows = {r["domain"]: r for r in (row("good.se", 5), row("fresh.se", 1), row("dull.se", 5), row("dull-old.se", 30),
+                                         row("new.se", 0, ""), row("gone.se", 90, "0"))}
+        due = [r["domain"] for r in pipeline.due_for_check(rows, {"good.se", "fresh.se"})]
+        self.assertEqual(due, ["new.se", "good.se", "dull-old.se"])
+
+    def test_missing_history_stops_the_run(self):
+        with tempfile.TemporaryDirectory() as d, patch("src.pipeline.upcoming", return_value={"2999-01-01": []}), self.assertRaises(SystemExit):
+            pipeline.run(1, 0.5, Path(d), Path(d) / "s", Path(d) / "l", Path(d) / "h", publish.Publisher(d))
+
+
+def history(path, pages):
+    con = crawls.connect_local()
+    for name, n in pages.items():
+        con.execute("INSERT INTO history VALUES (?, '2025-01', '2025-01', 1, ?, ?, 'swe', 'swe')", [name, n, n])
+    crawls.save(con, path, ["CC-MAIN-2025-01"])
+
+
+class TestCrawls(unittest.TestCase):
+    def test_counts_and_order_does_not_matter(self):
+        def pages(*rows):
+            return "(SELECT * FROM (VALUES " + ", ".join(map(str, rows)) + ") t(url_host_tld, url_host_registered_domain, content_languages))"
+
+        new = pages(("se", "a.se", "zho"), ("com", "b.com", "eng"), ("nu", "c.nu", "eng,swe"))
+        old = pages(("se", "a.se", "swe"), ("se", "a.se", "swe,eng"), ("se", "a.se", "eng"))
+        results = []
+        for order in ((("CC-MAIN-2026-10", new), ("CC-MAIN-2024-10", old)), (("CC-MAIN-2024-10", old), ("CC-MAIN-2026-10", new))):
+            con = crawls.connect_local()
+            for crawl, source in order:
+                crawls.add_pages(con, crawl, source)
+            with tempfile.TemporaryDirectory() as d:
+                crawls.save(con, Path(d) / "h.parquet", [c for c, _ in order])
+                results.append(crawls.read(Path(d) / "h.parquet"))
+        self.assertEqual(results[0], results[1])
+        rows, done = results[0]
+        self.assertEqual(set(rows), {"a.se", "c.nu"})
+        self.assertEqual(rows["a.se"], {"pages": 3, "first_seen": "2024-10", "last_seen": "2026-10", "crawls": 2,
+                                        "language": "swe", "language_last": "zho"})
+        self.assertEqual(done, ["CC-MAIN-2024-10", "CC-MAIN-2026-10"])
 
 
 if __name__ == "__main__":
