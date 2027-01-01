@@ -1,6 +1,6 @@
 """Puts results where other programs can read them while a run is still going.
 
-- domains.csv.gz: one row per domain with everything known about it
+- domains.csv.gz: one row per domain that can be bought now or at its release, with everything known about it
 - status.json: what the scanner is doing right now, and how far it has come
 
 Both are files on the repo's "data" release. Host4AI's page "Expired domains" reads them.
@@ -40,16 +40,22 @@ def write_domains(path: Path, rows: dict, ranks: dict, history: dict) -> None:
     partial.replace(path)
 
 
+def buyable(rows: dict, released, feed) -> dict:
+    """Leaves out what nobody can buy: registered again, or renewed so that it left the registry's list."""
+    return {k: r for k, r in rows.items() if (r["free"] != "0" if released(r) else k in feed)}
+
+
 def totals(rows: dict, ranks: dict, history: dict, released) -> dict:
+    """Counts of the buyable domains."""
     day_ago = (datetime.now(timezone.utc) - timedelta(hours=FREE_AGAIN_HOURS_REST)).strftime("%Y-%m-%dT%H:%M")
-    out = [r for r in rows.values() if released(r)]
-    free = [r for r in out if r["free"] == "1"]
+    coming = [r for r in rows.values() if not released(r)]
+    free = [r for r in rows.values() if r["free"] == "1" and released(r)]
     return {
-        "domains": len(rows), "coming": len(rows) - len(out), "released": len(out), "free": len(free),
-        "taken": sum(r["free"] == "0" for r in out), "not_asked": sum(r["free"] == "" for r in out),
+        "domains": len(rows), "coming": len(coming), "free": len(free),
+        "not_asked": len(rows) - len(coming) - len(free),
         "free_checked_last_day": sum(r["free_checked"] >= day_ago for r in free),
         "free_with_pages": sum(r["domain"] in history for r in free), "free_with_links": sum(r["domain"] in ranks for r in free),
-        "coming_with_pages": sum(r["domain"] in history for r in rows.values() if not released(r)),
+        "coming_with_pages": sum(r["domain"] in history for r in coming),
     }
 
 

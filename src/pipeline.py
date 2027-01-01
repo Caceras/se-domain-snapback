@@ -22,7 +22,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 from config import FREE_AGAIN_HOURS, FREE_AGAIN_HOURS_REST, HISTORY_FILE, LINKS_FILE, REPORT_DIR, STATE_FILE
 from src import crawls, index_checker, links, registry, state
 from src.fetcher import fetch_drop_list
-from src.publish import Publisher, totals
+from src.publish import Publisher, buyable, totals
 from src.reporter import generate_report
 
 RELEASE_HOUR_UTC = 4
@@ -74,9 +74,10 @@ def scan_new_days(days: dict, report_dir: Path, seen: dict) -> int:
 
 
 def due_for_check(rows: dict, valued) -> list[dict]:
-    """Released domains whose answer is missing or old. Registered again means done."""
+    """Released domains whose answer is missing or old. Registered again means done, but not on the
+    release day itself: the registry can be late, and a wrong "taken" would hide the domain for good."""
     now, soon, later = now_text(), hours_ago(FREE_AGAIN_HOURS), hours_ago(FREE_AGAIN_HOURS_REST)
-    todo = [r for r in rows.values() if r["free"] != "0" and released(r, now)
+    todo = [r for r in rows.values() if (r["free"] != "0" or r["release_date"] >= later[:10]) and released(r, now)
             and r["free_checked"] < (soon if r["domain"] in valued else later)]
     todo.sort(key=lambda r: r["release_date"], reverse=True)
     # Never asked first, then those worth something, then the oldest answers
@@ -116,8 +117,8 @@ def fill_archive(rows: dict, deadline: float, seen: dict, ranks: dict) -> int:
 
 
 def summary(t: dict) -> str:
-    return (f"{t['domains']} domains, {t['coming']} coming, {t['free']} free ({t['free_with_pages']} with pages, "
-            f"{t['free_with_links']} with links), {t['taken']} taken, {t['not_asked']} not asked yet")
+    return (f"{t['domains']} buyable domains, {t['coming']} coming, {t['free']} free ({t['free_with_pages']} with pages, "
+            f"{t['free_with_links']} with links), {t['not_asked']} not asked yet")
 
 
 def run(minutes: float, archive_minutes: float = 10, report_dir: Path = REPORT_DIR, state_file: Path = STATE_FILE,
@@ -135,18 +136,21 @@ def run(minutes: float, archive_minutes: float = 10, report_dir: Path = REPORT_D
     print("New release days", flush=True)
     new_days = scan_new_days(days, report_dir, seen)
     rows = state.merge(state.from_reports(report_dir), state.load(state_file))
-    count = lambda: totals(rows, ranks, seen, lambda r: released(r, now_text()))
+    feed = {d["name"] for day in days.values() for d in day}
+    out = lambda r: released(r, now_text())
+    listed = lambda: buyable(rows, out, feed)
+    count = lambda: totals(listed(), ranks, seen, out)
     about = {"crawls": len(crawled), "newest_crawl": max(crawled, default="")}
     state.save(state_file, rows)
     if new_days:
-        pub.domains(rows, ranks, seen, force=True)
+        pub.domains(listed(), ranks, seen, force=True)
     pub.status("free", totals=count(), force=True, **about)
 
     print("Free now?", flush=True)
 
     def progress(done, total):
         state.save(state_file, rows)
-        pub.domains(rows, ranks, seen, also=[state_file])
+        pub.domains(listed(), ranks, seen, also=[state_file])
         pub.status("free", done, total, totals=count(), **about)
 
     valued = ranks.keys() | seen.keys()
@@ -158,7 +162,7 @@ def run(minutes: float, archive_minutes: float = 10, report_dir: Path = REPORT_D
     pub.status("archive", totals=count(), force=True, **about)
     looked = fill_archive(rows, min(end, time.monotonic() + archive_minutes * 60), seen, ranks)
     state.save(state_file, rows)
-    pub.domains(rows, ranks, seen, force=True)
+    pub.domains(listed(), ranks, seen, force=True)
     done = {"asked": found["asked"], "due": found["due"], "taken": found["taken"], "new_days": new_days,
             "minutes": round((time.monotonic() - start) / 60)}
     pub.status("idle", totals=count(), force=True, last_finished=now_text() + ":00Z", last_run=done, **about)
