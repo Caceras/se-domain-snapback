@@ -17,6 +17,7 @@ import requests
 sys.path.insert(0, str(__file__).rsplit("/", 2)[0])
 from config import (
     ARCHIVE_ATTEMPTS,
+    ARCHIVE_GIVE_UP_AFTER,
     ARCHIVE_PAUSE_SECONDS,
     ARCHIVE_THREADS,
     ARCHIVE_TIMEOUT_SECONDS,
@@ -86,12 +87,17 @@ def check_many(names: list[str], deadline: float = None, on_result=None) -> int:
         on_result: Called with (name, result) for each finished lookup
 
     Returns:
-        Number of lookups that were made
+        Number of lookups that were made. After many failures in a row it stops early:
+        the archive is down, and waiting for it would only hold up the run.
     """
+    failed = 0
+
     def one(name):
-        if deadline is not None and time.monotonic() >= deadline:
+        nonlocal failed
+        if failed >= ARCHIVE_GIVE_UP_AFTER or (deadline is not None and time.monotonic() >= deadline):
             return 0
         result = check_wayback_index(name, attempts=ARCHIVE_ATTEMPTS)
+        failed = failed + 1 if result["indexed"] is None else 0
         if on_result:
             on_result(name, result)
         time.sleep(ARCHIVE_PAUSE_SECONDS)

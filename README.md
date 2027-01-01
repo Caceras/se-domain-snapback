@@ -65,8 +65,8 @@ The web interface will be available at `http://localhost:5000`
 ### Basic Usage
 
 ```bash
-# The daily run
-python src/pipeline.py --minutes 300 --free-minutes 90
+# Page history, links, then a scan
+python src/crawls.py && python src/links.py && python src/pipeline.py --minutes 105
 
 # List ALL domains releasing tonight (default)
 python src/main.py
@@ -83,14 +83,15 @@ python src/main.py --test-fetch
 
 ## How It Works
 
-`src/pipeline.py` runs every day (`.github/workflows/daily-scan.yml`):
+A scan starts every other hour (`.github/workflows/daily-scan.yml`) and ends early when nothing is due. No AI is involved, so it uses no tokens.
 
-1. **Coming releases**: reads the registry's (Internetstiftelsen) list and checks every release day that has no report yet. Since 8 December 2026 expired domains wait 30 days instead of 7, so names are known about a month ahead. Nothing was released from 15 December 2026 to 6 January 2027 because of that change.
-2. **Free now?**: asks the registry's own Free service about domains that have been released. Missing DNS is not used, because most names without DNS are registered.
-3. **Page counts**: looks up archived pages (Internet Archive, up to 500) for free and coming domains that lack them, best linked first. A failed lookup is stored as "not checked", never as zero.
-4. **Links**: once a quarter, reads how well linked every .se and .nu domain was from [Common Crawl's web graph](https://commoncrawl.org/web-graphs) (`links.csv.gz`). A low rank is a strong domain.
+1. **Page history** (`src/crawls.py`): counts pages per domain in [Common Crawl's page index](https://commoncrawl.org/columnar-index), for every .se and .nu domain at once. A whole crawl takes seconds. All crawls since 2019 are in `history.parquet`; a new one is added about once a month.
+2. **Links** (`src/links.py`): once a quarter, reads how well linked every .se and .nu domain was from [Common Crawl's web graph](https://commoncrawl.org/web-graphs). A low rank is a strong domain.
+3. **Coming releases**: reads the registry's (Internetstiftelsen) list and writes a report for every release day that has none yet. Since 8 December 2026 expired domains wait 30 days instead of 7, so names are known about a month ahead. Nothing was released from 15 December 2026 to 6 January 2027 because of that change.
+4. **Free now?**: asks the registry's own Free service. Domains with old pages or links are asked about again after 3 hours, the rest once a day. Missing DNS is not used, because most names without DNS are registered.
+5. **Internet Archive**: page counts for well linked domains that no crawl saw. It stops early when the archive is down. A failed lookup is stored as "not checked", never as zero.
 
-Results are kept in `expired-domains.csv.gz` on the [data release](https://github.com/Caceras/se-domain-snapback/releases/tag/data), one row per domain. Daily reports stay in `/reports`.
+Results are on the [data release](https://github.com/Caceras/se-domain-snapback/releases/tag/data): `domains.csv.gz` has one row per domain with everything known, and `status.json` says what the scanner is doing right now. Host4AI's private page "Expired domains" reads both. Reports per release day stay in `/reports`.
 
 ## Configuration
 
@@ -102,7 +103,7 @@ Edit `config.py` to customize:
 
 The scanner runs automatically via GitHub Actions:
 
-- **Schedule**: Daily to capture domains releasing tonight
+- **Schedule**: Every other hour
 - **Manual Trigger**: Use the "Run workflow" button in the Actions tab
 - **Auto-commit**: Reports are automatically committed to the repository
 

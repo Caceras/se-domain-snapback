@@ -36,7 +36,9 @@ def from_reports(report_dir: Path) -> dict[str, dict]:
             row = _row(d["domain"]) | {"release_date": d["release_date"]}
             checked = str(d.get("checked_at") or "")[:16]
             pages, source = d.get("estimated_pages"), d.get("index_source") or ""
-            if d.get("indexed") and source:
+            if source == "commoncrawl":
+                pass  # Kept in the history file, which covers every domain
+            elif d.get("indexed") and source:
                 row.update(pages="" if pages is None else pages, pages_source=source, pages_checked=checked)
             elif d.get("indexed") is False and source == "wayback" and checked[:10] >= ZERO_BUG_FIXED:
                 row.update(pages=0, pages_source=source, pages_checked=checked)
