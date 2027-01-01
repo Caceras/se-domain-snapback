@@ -66,7 +66,9 @@ jobs:
       - name: Page history from Common Crawl
         # Only reads crawls that are not in the file yet, about one a month.
         continue-on-error: true
-        run: python -u src/crawls.py
+        run: |
+          python -u src/crawls.py --minutes 30
+          gh release upload data state/history.parquet --clobber
 
       - name: Scan
         env:

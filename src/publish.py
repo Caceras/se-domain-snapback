@@ -79,12 +79,13 @@ class Publisher:
         self.status_file.write_text(json.dumps(data), encoding="utf-8")
         self.upload(self.status_file)
 
-    def domains(self, rows: dict, ranks: dict, history: dict, force: bool = False) -> bool:
+    def domains(self, rows: dict, ranks: dict, history: dict, force: bool = False, also=()) -> bool:
         if not force and time.monotonic() - self.domains_at < DOMAINS_EVERY:
             return False
         self.domains_at = time.monotonic()
         write_domains(self.domains_file, rows, ranks, history)
-        self.upload(self.domains_file)
+        for path in (self.domains_file, *also):  # Also the scanner's memory, so a stopped run loses little
+            self.upload(path)
         self.data_version = now()
         return True
 

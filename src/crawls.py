@@ -10,6 +10,7 @@ A count here means "pages seen in the largest crawl", not every page the site ev
 A domain that is missing was never seen with a working page in any crawl since 2019.
 """
 
+import argparse
 import sys
 import time
 from pathlib import Path
@@ -24,6 +25,7 @@ PATHS_URL = "https://data.commoncrawl.org/crawl-data/{id}/cc-index-table.paths.g
 DATA_URL = "https://data.commoncrawl.org/"
 FIRST_CRAWL = "CC-MAIN-2019"
 TLDS = ("se", "nu")
+WAITS = (15, 60, 120, 0)  # Seconds to wait after each failed try
 COLUMNS = {
     "domain": "VARCHAR", "first_seen": "VARCHAR", "last_seen": "VARCHAR", "crawls": "INTEGER",
     "pages": "INTEGER", "pages_last": "INTEGER", "language": "VARCHAR", "language_last": "VARCHAR",
@@ -38,7 +40,7 @@ def connect_local() -> duckdb.DuckDBPyConnection:
 
 def connect() -> duckdb.DuckDBPyConnection:
     con = connect_local()
-    con.execute("INSTALL httpfs; LOAD httpfs; SET http_retries=6; SET http_retry_wait_ms=2000; SET enable_progress_bar=false")
+    con.execute("INSTALL httpfs; LOAD httpfs; SET http_retries=6; SET http_retry_wait_ms=2000; SET enable_progress_bar=false; SET threads=4")
     return con
 
 
@@ -103,6 +105,13 @@ def add_pages(con, crawl: str, source: str) -> int:
     return count
 
 
+def count_crawl(con, crawl: str) -> int:
+    paths = [DATA_URL + r[0] for r in con.execute(
+        "SELECT line FROM read_csv(?, header=false, columns={'line': 'VARCHAR'}) WHERE line LIKE '%/subset=warc/%'",
+        [PATHS_URL.format(id=crawl)]).fetchall()]
+    return add_pages(con, crawl, f"read_parquet({files_with(con, paths)!r})")
+
+
 def update(path: Path = HISTORY_FILE, minutes: float = 60) -> None:
     start = time.monotonic()
     con = connect()
@@ -110,22 +119,29 @@ def update(path: Path = HISTORY_FILE, minutes: float = 60) -> None:
     crawls = [r[0] for r in con.execute("SELECT id FROM read_json(?) WHERE id >= ? ORDER BY id DESC", [CRAWLS_URL, FIRST_CRAWL]).fetchall()]
     if not crawls:
         raise SystemExit("Common Crawl's list of crawls is empty or could not be read")
-    new = 0
+    new = refused = 0
     for crawl in crawls:
         if crawl in done:
             continue
         if time.monotonic() - start > minutes * 60:
             break
-        try:
-            paths = [DATA_URL + r[0] for r in con.execute(
-                "SELECT line FROM read_csv(?, header=false, columns={'line': 'VARCHAR'}) WHERE line LIKE '%/subset=warc/%'",
-                [PATHS_URL.format(id=crawl)]).fetchall()]
-            files = files_with(con, paths)
-            count = add_pages(con, crawl, f"read_parquet({files!r})")
-        except duckdb.Error as error:
-            # The newest crawl is announced before its index is ready. Anything else is tried again next run.
-            print(f"{crawl}: not readable now ({str(error)[:120]})", flush=True)
+        count = None
+        for wait in WAITS:
+            try:
+                count = count_crawl(con, crawl)
+                break
+            except duckdb.Error as error:
+                # Common Crawl turns requests away for a while when they come too fast. The newest
+                # crawl can also be announced before its index is ready.
+                print(f"{crawl}: not readable ({' '.join(str(error).split())[-160:]})", flush=True)
+                time.sleep(wait)
+        if count is None:
+            refused += 1
+            if refused == 3:
+                print("Three crawls in a row could not be read. The next run continues from here.", flush=True)
+                break
             continue
+        refused = 0
         if not count:
             print(f"{crawl}: no .se or .nu pages found, skipped", flush=True)
             continue
@@ -138,4 +154,6 @@ def update(path: Path = HISTORY_FILE, minutes: float = 60) -> None:
 
 
 if __name__ == "__main__":
-    update()
+    parser = argparse.ArgumentParser(description="Page history from Common Crawl")
+    parser.add_argument("--minutes", type=float, default=60, help="Time limit; the next run continues")
+    update(minutes=parser.parse_args().minutes)

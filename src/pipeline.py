@@ -146,7 +146,7 @@ def run(minutes: float, archive_minutes: float = 10, report_dir: Path = REPORT_D
 
     def progress(done, total):
         state.save(state_file, rows)
-        pub.domains(rows, ranks, seen)
+        pub.domains(rows, ranks, seen, also=[state_file])
         pub.status("free", done, total, totals=count(), **about)
 
     valued = ranks.keys() | seen.keys()
