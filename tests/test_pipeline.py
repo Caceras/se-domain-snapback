@@ -169,11 +169,15 @@ class TestRun(unittest.TestCase):
             with gzip.open(out / "domains.csv.gz", "rt", encoding="utf-8") as f:
                 rows = {r["domain"]: r for r in csv.DictReader(f)}
             self.assertEqual((rows["old.se"]["pages"], rows["old.se"]["free"], rows["old.se"]["language"]), ("40", "1", "swe"))
-            self.assertEqual((rows["taken.se"]["free"], rows["soon.se"]["free"], rows["plain.se"]["archive_pages"]), ("0", "", "3"))
+            self.assertEqual((rows["soon.se"]["free"], rows["plain.se"]["archive_pages"]), ("", "3"))
+            self.assertNotIn("taken.se", rows)                                    # nobody can buy it
             status = json.loads((out / "status.json").read_text())
             self.assertEqual((status["stage"], status["totals"]["free"], status["totals"]["coming"], status["crawls"]), ("idle", 2, 3, 1))
             self.assertEqual(uploads[-2:], ["domains.csv.gz", "status.json"])     # the list goes up before its version number
+            feed["se"] = feed["se"][:1]                                           # seen.se was renewed by its owner
             go()
+            with gzip.open(out / "domains.csv.gz", "rt", encoding="utf-8") as f:
+                self.assertEqual({r["domain"] for r in csv.DictReader(f)}, {"old.se", "plain.se", "soon.se", "soon.nu"})
             self.assertEqual((asked, looked), ([], []))                           # nothing is repeated too early
 
     def test_valuable_domains_are_asked_about_more_often(self):
@@ -183,6 +187,11 @@ class TestRun(unittest.TestCase):
                                          row("new.se", 0, ""), row("gone.se", 90, "0"))}
         due = [r["domain"] for r in pipeline.due_for_check(rows, {"good.se", "fresh.se"})]
         self.assertEqual(due, ["new.se", "good.se", "dull-old.se"])
+
+    def test_taken_is_asked_about_again_only_around_the_release(self):
+        row = lambda name, day: {"domain": name, "release_date": day, "free": "0", "free_checked": pipeline.hours_ago(5)}
+        rows = {r["domain"]: r for r in (row("today.se", pipeline.hours_ago(20)[:10]), row("old.se", "2026-06-01"))}
+        self.assertEqual([r["domain"] for r in pipeline.due_for_check(rows, {"today.se", "old.se"})], ["today.se"])
 
     def test_missing_history_stops_the_run(self):
         with tempfile.TemporaryDirectory() as d, patch("src.pipeline.upcoming", return_value={"2999-01-01": []}), self.assertRaises(SystemExit):

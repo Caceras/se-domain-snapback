@@ -91,7 +91,7 @@ A scan starts every other hour (`.github/workflows/daily-scan.yml`) and ends ear
 4. **Free now?**: asks the registry's own Free service. Domains with old pages or links are asked about again after 3 hours, the rest once a day. Missing DNS is not used, because most names without DNS are registered.
 5. **Internet Archive**: page counts for well linked domains that no crawl saw. It stops early when the archive is down. A failed lookup is stored as "not checked", never as zero.
 
-Results are on the [data release](https://github.com/Caceras/se-domain-snapback/releases/tag/data): `domains.csv.gz` has one row per domain with everything known, and `status.json` says what the scanner is doing right now. Host4AI's private page "Expired domains" reads both. Reports per release day stay in `/reports`.
+Results are on the [data release](https://github.com/Caceras/se-domain-snapback/releases/tag/data): `domains.csv.gz` has one row per domain that can be bought, now or at its release, with everything known (taken and renewed ones are left out), and `status.json` says what the scanner is doing right now. Host4AI's private page "Expired domains" reads both. Reports per release day stay in `/reports`.
 
 ## Configuration
 
